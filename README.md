@@ -337,7 +337,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**CSE_95 Team**
+**@mohanavel**
 - Specialized in employment analytics and web development
 - Focus on government portal integration and data analytics
 
